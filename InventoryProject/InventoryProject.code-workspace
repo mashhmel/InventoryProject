@@ -1,0 +1,21 @@
+{
+  "folders": [
+    { "name": "Backend (Java)", "path": "./backend" },
+    { "name": "Frontend (React)", "path": "./frontend" }
+  ],
+  "settings": {
+    "java.project.sourcePaths": ["backend/src"],
+    "editor.formatOnSave": true,
+    "editor.defaultFormatter": "esbenp.prettier-vscode",
+    "[java]": {
+      "editor.defaultFormatter": "redhat.java"
+    }
+  },
+  "extensions": {
+    "recommendations": [
+      "vscjava.vscode-java-pack",
+      "esbenp.prettier-vscode",
+      "dsznajder.es7-react-js-snippets"
+    ]
+  }
+}
